@@ -1,0 +1,18 @@
+# Secret local config (never commit to GitHub)
+config_local.py
+.env
+
+# Persistent runtime data & SQLite databases
+data/
+*.db
+*.db-wal
+*.db-shm
+*.lock
+*.log
+
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
